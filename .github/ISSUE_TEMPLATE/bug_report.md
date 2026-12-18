@@ -12,6 +12,6 @@ labels: bug
 A link or a small snippet helps most.
 
 **Setup**
-- encrivo-snow version:
+- @encrivolabs/snow version:
 - Framework (React, Next.js, plain HTML) and version:
 - Browser and OS:

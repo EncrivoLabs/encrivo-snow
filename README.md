@@ -1,4 +1,4 @@
-# encrivo-snow
+# @encrivolabs/snow
 
 Snow that falls over your site and **settles on it**. Crystals pile up on your buttons, cards, nav and even the letters of your logo, then melt under the cursor.
 
@@ -16,7 +16,7 @@ For React and Next.js, with a framework-free core you can use on any page.
 ## Install
 
 ```sh
-npm install encrivo-snow
+npm install @encrivolabs/snow
 ```
 
 ## Next.js
@@ -25,7 +25,7 @@ Add `<Snowfall />` once to your root layout. It's a client component already, so
 
 ```tsx
 // app/layout.tsx
-import { Snowfall } from "encrivo-snow/react";
+import { Snowfall } from "@encrivolabs/snow/react";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -63,7 +63,7 @@ Pass `enabled={false}` to remove it. For example, to keep it out of an admin are
 "use client";
 
 import { usePathname } from "next/navigation";
-import { Snowfall } from "encrivo-snow/react";
+import { Snowfall } from "@encrivolabs/snow/react";
 
 export function SiteSnow() {
   const pathname = usePathname();
@@ -76,7 +76,7 @@ export function SiteSnow() {
 It works the same in any React app (Vite, Remix, Gatsby and so on):
 
 ```tsx
-import { Snowfall } from "encrivo-snow/react";
+import { Snowfall } from "@encrivolabs/snow/react";
 
 export function App() {
   return (
@@ -93,7 +93,7 @@ export function App() {
 Use the hook to put the on/off control anywhere, and hide the built-in switch:
 
 ```tsx
-import { useSnowfall } from "encrivo-snow/react";
+import { useSnowfall } from "@encrivolabs/snow/react";
 
 function SnowSwitch() {
   const snow = useSnowfall({ toggle: false });
@@ -111,7 +111,7 @@ Use either `<Snowfall />` or `useSnowfall()`, not both, or you'll get two snowfa
 ## Without a framework
 
 ```js
-import { createSnow } from "encrivo-snow";
+import { createSnow } from "@encrivolabs/snow";
 
 const snow = createSnow({ season: { from: [12, 1], until: [1, 7] } });
 

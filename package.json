@@ -1,5 +1,5 @@
 {
-  "name": "encrivo-snow",
+  "name": "@encrivolabs/snow",
   "version": "0.1.0",
   "description": "Snow that falls over your site and settles on your buttons, nav and logo. For React and Next.js, or any page.",
   "keywords": [

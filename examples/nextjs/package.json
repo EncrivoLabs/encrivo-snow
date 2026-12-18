@@ -7,7 +7,7 @@
     "start": "next start"
   },
   "dependencies": {
-    "encrivo-snow": "latest",
+    "@encrivolabs/snow": "latest",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"

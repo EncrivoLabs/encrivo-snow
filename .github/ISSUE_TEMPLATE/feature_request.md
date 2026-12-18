@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: An idea for encrivo-snow
+about: An idea for @encrivolabs/snow
 labels: enhancement
 ---
 

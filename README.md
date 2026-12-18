@@ -1,5 +1,14 @@
 # @encrivolabs/snow
 
+[![npm version](https://img.shields.io/npm/v/@encrivolabs/snow?color=5b86b5)](https://www.npmjs.com/package/@encrivolabs/snow)
+[![npm downloads](https://img.shields.io/npm/dw/@encrivolabs/snow?color=5b86b5)](https://www.npmjs.com/package/@encrivolabs/snow)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@encrivolabs/snow?label=gzipped&color=5b86b5)](https://bundlephobia.com/package/@encrivolabs/snow)
+[![CI](https://github.com/EncrivoLabs/encrivo-snow/actions/workflows/ci.yml/badge.svg)](https://github.com/EncrivoLabs/encrivo-snow/actions/workflows/ci.yml)
+[![TypeScript](https://img.shields.io/badge/types-included-5b86b5)](https://github.com/EncrivoLabs/encrivo-snow/blob/main/src/options.ts)
+[![license](https://img.shields.io/npm/l/@encrivolabs/snow?color=5b86b5)](https://github.com/EncrivoLabs/encrivo-snow/blob/main/LICENSE)
+
+**[npm](https://www.npmjs.com/package/@encrivolabs/snow)** · **[GitHub](https://github.com/EncrivoLabs/encrivo-snow)** · **[Changelog](https://github.com/EncrivoLabs/encrivo-snow/blob/main/CHANGELOG.md)** · **[Report a bug](https://github.com/EncrivoLabs/encrivo-snow/issues/new?template=bug_report.md)**
+
 Snow that falls over your site and **settles on it**. Crystals pile up on your buttons, cards, nav and even the letters of your logo, then melt under the cursor.
 
 For React and Next.js, with a framework-free core you can use on any page.
@@ -13,11 +22,28 @@ For React and Next.js, with a framework-free core you can use on any page.
 - **Seasonal.** Set a `season` and it only shows up in December, for example, every year.
 - **Small.** No dependencies, about 8 KB gzipped.
 
+## Contents
+
+- [Install](#install)
+- [Next.js](#nextjs)
+- [React](#react)
+- [Without a framework](#without-a-framework)
+- [Where snow settles](#where-snow-settles)
+- [Options](#options)
+- [Styling the switch](#styling-the-switch)
+- [Accessibility](#accessibility) · [Performance](#performance) · [Browser support](#browser-support)
+
 ## Install
 
 ```sh
 npm install @encrivolabs/snow
+# or
+pnpm add @encrivolabs/snow
+yarn add @encrivolabs/snow
+bun add @encrivolabs/snow
 ```
+
+React 18 or newer is only needed if you use `@encrivolabs/snow/react`. The core has no dependencies.
 
 ## Next.js
 
@@ -39,7 +65,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-Then mark where snow should settle:
+Then mark where snow should settle (see [Where snow settles](#where-snow-settles)):
 
 ```tsx
 <a href="/contact" className="button" data-snow>
@@ -54,6 +80,8 @@ Then mark where snow should settle:
 ```
 
 From 1 December to 7 January, every year. Out of season it adds nothing to the page, so you can leave it in.
+
+For a complete app, see [`examples/nextjs`](https://github.com/EncrivoLabs/encrivo-snow/tree/main/examples/nextjs).
 
 ### Hiding it on some pages
 
@@ -205,6 +233,14 @@ Or target `.encrivo-snow-toggle` (or your own `toggle.className`) directly. The 
 
 All current versions of Chrome, Edge, Firefox and Safari (anything with `ResizeObserver` and `Path2D`).
 
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/EncrivoLabs/encrivo-snow/blob/main/CONTRIBUTING.md) to get set up, and the [changelog](https://github.com/EncrivoLabs/encrivo-snow/blob/main/CHANGELOG.md) for what's new.
+
 ## License
 
-[MIT](LICENSE) © Encrivo Labs
+[MIT](https://github.com/EncrivoLabs/encrivo-snow/blob/main/LICENSE) © [Encrivo Labs](https://www.encrivolabs.com)
+
+---
+
+Made by **[Encrivo Labs](https://www.encrivolabs.com)**, a digital product studio. It started as the seasonal snow on [encrivolabs.com](https://www.encrivolabs.com). More open source at [github.com/EncrivoLabs](https://github.com/EncrivoLabs).

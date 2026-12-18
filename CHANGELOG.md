@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- README: badges, links, install commands for every package manager, contents and footer. No code changes.
+
 ## 0.1.0
 
 First release.

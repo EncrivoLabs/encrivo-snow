@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>encrivo-snow</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f8fa;
+        --fg: #16181d;
+        --muted: #5d6470;
+        --card: #ffffff;
+        --line: #e3e6eb;
+        --accent: #16181d;
+        --accent-fg: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d0f12;
+          --fg: #eef1f5;
+          --muted: #9aa3b0;
+          --card: #16191e;
+          --line: #262b33;
+          --accent: #eef1f5;
+          --accent-fg: #0d0f12;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      nav {
+        position: sticky;
+        top: 16px;
+        z-index: 10;
+        margin: 16px auto 0;
+        width: min(720px, calc(100% - 32px));
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 20px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+      }
+      nav b { letter-spacing: -0.01em; }
+      nav a { color: var(--muted); text-decoration: none; margin-left: 16px; }
+      main { width: min(720px, calc(100% - 32px)); margin: 0 auto; padding: 96px 0; }
+      h1 { font-size: clamp(40px, 8vw, 72px); line-height: 1; letter-spacing: -0.04em; margin: 0 0 20px; }
+      p { color: var(--muted); max-width: 52ch; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .button {
+        display: inline-block;
+        padding: 14px 24px;
+        border-radius: 12px;
+        background: var(--accent);
+        color: var(--accent-fg);
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .button.ghost { background: var(--card); color: var(--fg); border: 1px solid var(--line); }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 96px; }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+      .card h3 { margin: 0 0 4px; font-size: 16px; }
+      .card p { margin: 0; font-size: 14px; }
+      .mark { margin: 120px 0 40px; color: var(--fg); }
+      .mark svg { width: 100%; height: auto; display: block; }
+      code { font-family: ui-monospace, Menlo, monospace; font-size: 0.9em; }
+    </style>
+  </head>
+  <body>
+    <nav data-snow>
+      <b>encrivo-snow</b>
+      <span><a href="https://github.com/EncrivoLabs/encrivo-snow">GitHub</a><a href="https://www.npmjs.com/package/encrivo-snow">npm</a></span>
+    </nav>
+    <main>
+      <h1>Let it snow.</h1>
+      <p>
+        Crystals fall over the page and settle on anything marked <code>data-snow</code>. Hover a pile
+        to melt it, click to blow a gust, or scroll fast to shake the snow loose.
+      </p>
+      <div class="actions">
+        <a class="button" href="https://github.com/EncrivoLabs/encrivo-snow" data-snow>Get started</a>
+        <a class="button ghost" href="#cards" data-snow>See more</a>
+      </div>
+
+      <div class="cards" id="cards">
+        <div class="card" data-snow><h3>Settles</h3><p>Snow piles on buttons, cards and your nav.</p></div>
+        <div class="card" data-snow><h3>Melts</h3><p>The cursor is warm. Piles thaw under it.</p></div>
+        <div class="card" data-snow><h3>Shapes</h3><p>Snow follows the outline of an SVG logo.</p></div>
+      </div>
+
+      <div class="mark" data-snow="shape" data-snow-max="12">
+        <svg viewBox="0 0 600 120" aria-label="SNOW">
+          <text x="0" y="105" font-size="130" font-weight="800" font-family="system-ui, sans-serif" fill="currentColor" letter-spacing="-6">SNOW</text>
+        </svg>
+      </div>
+    </main>
+    <script type="module">
+      import { createSnow } from "./dist/index.js";
+      window.snow = createSnow({ storageKey: "encrivo-snow-demo" });
+    </script>
+  </body>
+</html>

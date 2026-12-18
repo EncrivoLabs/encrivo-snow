@@ -1,0 +1,92 @@
+{
+  "name": "encrivo-snow",
+  "version": "0.1.0",
+  "description": "Snow that falls over your site and settles on your buttons, nav and logo. For React and Next.js, or any page.",
+  "keywords": [
+    "snow",
+    "snowfall",
+    "christmas",
+    "winter",
+    "holiday",
+    "canvas",
+    "animation",
+    "react",
+    "nextjs"
+  ],
+  "homepage": "https://github.com/EncrivoLabs/encrivo-snow#readme",
+  "bugs": "https://github.com/EncrivoLabs/encrivo-snow/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EncrivoLabs/encrivo-snow.git"
+  },
+  "license": "MIT",
+  "author": "Encrivo Labs",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./dist/react.d.ts",
+        "default": "./dist/react.js"
+      },
+      "require": {
+        "types": "./dist/react.d.cts",
+        "default": "./dist/react.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run check",
+    "build:demo": "npm run build && rm -rf site && mkdir -p site && cp demo/index.html site/ && cp -R dist site/dist"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "typesVersions": {
+    "*": {
+      "react": [
+        "./dist/react.d.ts"
+      ]
+    }
+  }
+}

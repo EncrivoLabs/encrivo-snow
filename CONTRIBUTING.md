@@ -38,3 +38,11 @@ npm run check     # typecheck, tests and build
 | `src/crystal.ts` | Drawing the random six-armed crystals |
 | `src/styles.ts` | The styles added to the page |
 | `src/react.tsx` | `<Snowfall />` and `useSnowfall()` |
+
+## Releasing (maintainers)
+
+```sh
+npm version patch         # or minor; add notes to CHANGELOG.md first
+git push --follow-tags    # CI checks the tag and creates a GitHub release
+npm publish               # publishes @encrivolabs/snow, asks for your 2FA code
+```
